@@ -105,22 +105,14 @@ A collection of interactive games and programming projects I built while learnin
 
 Practising Data Structures and Algorithms to improve problem-solving skills, algorithmic thinking, and coding efficiency.
 
-[🔗 My LeetCode Profile](YOUR_LEETCODE_PROFILE_LINK)
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JerrinMajo&show_icons=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JerrinMajo&layout=compact&theme=transparent)
+[🔗 My LeetCode Profile](https://leetcode.com/u/JerrinMajo/)
 
 ---
 
 ## 📫 Connect With Me
 
 - **GitHub:** [JerrinMajo](https://github.com/JerrinMajo)
-- **LinkedIn:** [Add your LinkedIn profile](YOUR_LINKEDIN_PROFILE_LINK)
+- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/in/jerrin-majo-293470270/)
 
 ---
 
