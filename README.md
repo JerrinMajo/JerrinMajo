@@ -112,7 +112,7 @@ Practising Data Structures and Algorithms to improve problem-solving skills, alg
 ## 📫 Connect With Me
 
 - **GitHub:** [JerrinMajo](https://github.com/JerrinMajo)
-- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/in/jerrin-majo-293470270/)
+- **LinkedIn:** [](https://www.linkedin.com/in/jerrin-majo-293470270/)
 
 ---
 
