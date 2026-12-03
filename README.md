@@ -1,4 +1,3 @@
-![Jerrin Majo - Developer Banner](assets/github-banner.png)
 
 # Hey, I'm Jerrin 👋
 
