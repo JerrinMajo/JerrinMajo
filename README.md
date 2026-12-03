@@ -1,10 +1,12 @@
+![Jerrin Majo - Developer Banner](assets/github-banner.png)
+
 # Hey, I'm Jerrin 👋
 
-### B.Tech CSE (AI & ML) Student | Software Development | AI/ML | Robotics
+### B.Tech CSE (AI & ML) Student | Software Development | Robotics
 
-I'm a Computer Science student specializing in **Artificial Intelligence and Machine Learning**, passionate about building practical applications and exploring intelligent systems.
+I'm a Computer Science student passionate about building practical applications and exploring intelligent systems through software development, machine learning, and robotics.
 
-I enjoy working across software development, machine learning, and robotics while continuously strengthening my programming and engineering fundamentals.
+I enjoy learning new technologies, solving problems, and turning ideas into working projects.
 
 ## 🎯 Areas of Interest
 
@@ -18,11 +20,15 @@ I enjoy working across software development, machine learning, and robotics whil
 - Strengthening my foundations in Machine Learning and AI.
 - Improving problem-solving skills through DSA.
 - Learning Backend Development and exploring full-stack technologies.
-- Building projects involving software, AI, and robotics.
+- Building practical projects and improving my engineering skills.
 
 ## 🛠️ Technologies & Tools
 
-`Python` `C` `C++` `Java` `JavaScript` `HTML` `CSS` `Git` `GitHub` `OpenCV`
+**Programming:** `Python` `C` `C++` `Java` `JavaScript`
+
+**Web Development:** `HTML` `CSS`
+
+**Tools & Technologies:** `Git` `GitHub` `OpenCV` `Arduino`
 
 ---
 
@@ -31,9 +37,11 @@ I enjoy working across software development, machine learning, and robotics whil
 ## 🌐 Frontend Development
 
 ### 🛒 Amazon Clone
-An Amazon-inspired e-commerce website built using HTML, CSS and JavaScript.
 
-- Product browsing and cart management
+An Amazon-inspired e-commerce website developed using HTML, CSS and JavaScript, featuring interactive shopping functionality.
+
+- Product listings and dynamic rendering
+- Shopping cart and quantity management
 - Checkout and order tracking
 - Local Storage integration
 - Jasmine unit testing
@@ -43,7 +51,8 @@ An Amazon-inspired e-commerce website built using HTML, CSS and JavaScript.
 [🔗 View Repository](https://github.com/JerrinMajo/Amazon-clone)
 
 ### ▶️ YouTube Clone
-A frontend recreation of the YouTube homepage interface using HTML and CSS.
+
+A frontend recreation of the YouTube homepage, focusing on layout design, styling, and responsive UI elements.
 
 **Tech Stack:** `HTML` `CSS`
 
@@ -55,64 +64,61 @@ A frontend recreation of the YouTube homepage interface using HTML and CSS.
 
 ### AEGIS – Intelligent Defence Turret System
 
-A multidisciplinary engineering project exploring computer vision, object detection, embedded systems, and servo-controlled mechanical movement.
+A multidisciplinary engineering project exploring the integration of embedded systems, computer vision, and servo-controlled mechanical movement.
 
-- Camera-based visual input and object localisation.
 - Arduino-based hardware control.
+- Camera-based visual input.
 - YOLOv5-based drone detection research.
 - Servo-controlled pan-and-tilt mechanism.
+- 3D-printed mechanical structure.
 
-**Tech Stack:** `Python` `OpenCV` `YOLOv5` `Arduino` `C/C++`
+**Technologies:** `Python` `OpenCV` `YOLOv5` `Arduino` `C/C++`
 
-[🔗 View Repository](https://github.com/JerrinMajo/aegis-intelligent-defence-turret)
-
----
-
-## 🤖 Artificial Intelligence & Machine Learning
-
-Currently strengthening my foundations in machine learning, data analysis, and predictive modelling.
-
-*Projects coming soon.*
-
----
-
-## ⚙️ Backend Development
-
-Currently learning server-side programming, APIs, databases, and backend application development.
-
-*Projects coming soon.*
+[🔗 View Project & Documentation](https://github.com/JerrinMajo/aegis-intelligent-defence-turret)
 
 ---
 
 ## 🎮 JavaScript Games & Beginner Projects
 
-A collection of interactive games and programming projects I built while learning JavaScript and exploring fundamental programming concepts.
+An archive of my early JavaScript projects, developed while learning programming fundamentals, game logic, DOM interactions, and basic web development.
 
 | Project | Description |
 |---|---|
-| [Trex Game](https://github.com/JerrinMajo/Trex-Game) | Browser-based dinosaur jumping game |
-| [Angry Birds](https://github.com/JerrinMajo/AngryBirds) | Physics-inspired interactive game |
-| [Newton's Cradle](https://github.com/JerrinMajo/Newtons-cradle) | Interactive physics simulation |
-| [Monster Hunt](https://github.com/JerrinMajo/MonsterHunt) | JavaScript-based interactive game |
+| [Trex Game](https://github.com/JerrinMajo/Trex-Game) | Dinosaur jumping game |
+| [Angry Birds](https://github.com/JerrinMajo/AngryBirds) | Interactive physics-inspired game |
+| [Newton's Cradle](https://github.com/JerrinMajo/Newtons-cradle) | Physics-based simulation |
+| [Monster Hunt](https://github.com/JerrinMajo/MonsterHunt) | Interactive browser game |
 | [SyncBall](https://github.com/JerrinMajo/syncBall) | Interactive ball game |
-| [Tom and Jerry](https://github.com/JerrinMajo/tom-and-jerry) | JavaScript-based game project |
+| [Tom and Jerry](https://github.com/JerrinMajo/tom-and-jerry) | JavaScript game project |
 | [Shooting Game](https://github.com/JerrinMajo/ShootingGame) | Browser-based shooting game |
 | [Save the Planet](https://github.com/JerrinMajo/save-the-planet) | Interactive JavaScript game |
 
 ---
 
+## 🤖 Artificial Intelligence & Machine Learning
+
+Currently strengthening my understanding of machine learning, data analysis, and predictive modelling.
+
+*Projects in progress.*
+
+## ⚙️ Backend Development
+
+Currently exploring server-side programming, APIs, databases, and backend application architecture.
+
+*Projects in progress.*
+
 ## 🧠 Problem Solving & DSA
 
-Practising Data Structures and Algorithms to improve problem-solving skills, algorithmic thinking, and coding efficiency.
+Practising Data Structures and Algorithms to develop strong problem-solving skills and algorithmic thinking.
 
-[🔗 My LeetCode Profile](https://leetcode.com/u/JerrinMajo/)
+[🔗 LeetCode Profile](https://leetcode.com/u/JerrinMajo/)
 
 ---
 
 ## 📫 Connect With Me
 
 - **GitHub:** [JerrinMajo](https://github.com/JerrinMajo)
-- **LinkedIn:** [JerrinMajo](https://www.linkedin.com/in/jerrin-majo-293470270/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/jerrin-majo-293470270/)
 
 ---
 
