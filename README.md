@@ -23,3 +23,28 @@ I enjoy exploring the intersection of intelligent systems, software engineering,
 ---
 
 *Learning continuously. Building consistently. Exploring what's possible.*
+
+
+
+---
+
+## 🌐 Frontend Development
+
+### 🛒 Amazon Clone
+An Amazon-inspired e-commerce website built using HTML, CSS and JavaScript.
+
+- Product browsing and cart management
+- Checkout and order tracking
+- Local Storage integration
+- Jasmine unit testing
+
+**Tech Stack:** `HTML` `CSS` `JavaScript`
+
+[🔗 View Repository](https://github.com/JerrinMajo/Amazon-clone)
+
+### ▶️ YouTube Clone
+A frontend recreation of the YouTube interface using HTML and CSS.
+
+**Tech Stack:** `HTML` `CSS`
+
+[🔗 View Repository](https://github.com/JerrinMajo/youtube-clone-html-css)
